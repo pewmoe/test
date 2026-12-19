@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iraq's Dental Ministerial Question Bank</title>
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- =========================
+            MAIN HEADER
+    ========================== -->
+
+    <div class="header">
+
+        <div class="hero-icon">
+            🦷
+        </div>
+
+        <h1>Iraq's Dental Ministerial Question Bank</h1>
+
+        <p class="drali">
+         Made By
+            <strong>Pewmoe</strong>
+        </p>
+
+        <p class="hero-subtitle">
+            Built by a sleep-deprived dental student for other sleep-deprived dental students.
+        </p>
+
+    </div>
+
+
+
+    <!-- =========================
+            THE LOBBY
+    ========================== -->
+
+    <!-- THE LOBBY (Visible by default) -->
+
+    <div id="intro-screen">
+
+        <div class="intro-header">
+
+            <h1>Welcome to the Ministerial Crammer</h1>
+
+            <p>Choose your subject to begin:</p>
+
+            <p class="choose-subject">
+                Choose your suffering.
+            </p>
+
+        </div>
+
+        <div class="subject-grid">
+
+            <div class="subject-card">
+
+                <div class="subject-emoji">🦷</div>
+
+                <h3>Orthodontics(4th year)</h3>
+
+                <button onclick="startSubject('ortho')">
+                    Start Studying
+                </button>
+
+            </div>
+
+            <div class="subject-card">
+
+                <div class="subject-emoji">👄</div>
+
+                <h3>Prosthodontics(4th year)</h3>
+
+                <button onclick="startSubject('prostho')">
+                    Start Studying
+                </button>
+
+            </div>
+
+            <div class="subject-card">
+
+                <div class="subject-emoji">🦴</div>
+
+                <h3>Oral Surgery(4th year)</h3>
+
+                <button onclick="startSubject('surgery')">
+                    Start Studying
+                </button>
+
+            </div>
+
+            <div class="subject-card">
+
+                <div class="subject-emoji">🪥</div>
+
+                <h3>Conservative(4th year)</h3>
+
+                <button onclick="startSubject('conservative')">
+                    Start Studying
+                </button>
+
+            </div>
+            <div class="subject-card">
+                <div class="subject-emoji">---___---</div>
+
+                <h3>Oral surgery(5th year)</h3>
+
+                <button onclick="startSubject('os5th')">
+                    Start Studying
+                </button>
+            </div>
+
+            <div class="subject-card">
+                <div class="subject-emoji">---___---</div>
+
+                <h3>Orthodontics(5th year)</h3>
+                <button onclick="startSubject('ortho5th')">
+                    Start Studying
+                </button>
+            </div>
+          
+            <div class="subject-card">
+                <div class="subject-emoji">---___---</div>
+
+                <h3>place holder</h3>
+
+                <button onclick="startSubject('place')">
+                    Start place holder
+                </button>
+            </div>
+            <div class="subject-card">
+                <div class="subject-emoji">---___---</div>
+
+                <h3>Prosthodontics(5th year)</h3>
+                <button onclick="startSubject('pros5th')">
+                    Start Studying
+                </button>
+            </div>
+
+
+        
+
+            <!-- Add more buttons here later -->
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+          🧠 THE QUIZ ENGINE
+    ========================== -->
+
+    <!-- 🧠 THE QUIZ ENGINE (Hidden by default) -->
+
+    <div id="quiz-screen" class="hidden">
+
+        <div class="header">
+
+            <h1 id="quiz-title">
+                Subject Title Goes Here
+            </h1>
+
+            <p class="drali">
+                Questions and answers provided by Dr. Ali Mansour
+            </p>
+
+        </div>
+
+
+        <div class="controls">
+
+            <select id="section-nav"
+                    onchange="navigateToSection(this.value)">
+
+                <option value="">
+                    Select a lecture
+                </option>
+
+            </select>
+
+            <div class="button-group">
+
+                <button onclick="showRandomQuestion()">
+                    🎲 Random Question
+                </button>
+
+                <button class="reset-btn"
+                        onclick="resetQuizData()">
+
+                    Reset Quiz
+
+                </button>
+                <button id="review-btn"
+onclick="startReviewMode()">
+
+📕 Review Mistakes (0)
+
+</button>
+
+                <button id="theme-btn"
+                        onclick="toggleTheme()">
+
+                    Light Mode
+
+                </button>
+
+                <button id="wholesome-btn"
+                        onclick="toggleWholesome()">
+
+                    💛 Wholesome: Off
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="scoreboard">
+
+            <div class="score-row">
+
+                <span id="score-correct"
+                      class="score-correct">
+
+                    0
+
+                </span>
+
+                <span class="score-separator">
+
+                    /
+
+                </span>
+
+                <span id="score-wrong"
+                      class="score-wrong">
+
+                    0
+
+                </span>
+
+            </div>
+
+            <div id="streakDisplay">
+
+                🔥 Streak:
+                <span id="currentStreak">0</span>
+
+                |
+
+                🏆 Best:
+                <span id="bestStreak">0</span>
+
+            </div>
+
+            <div id="streakMessage"></div>
+
+        </div>
+
+
+
+        <!-- Keep all existing scoreboards and quiz containers here exactly as they were! AND DONT FUCK WITH THEM. -->
+
+        <div id="quiz-container"></div>
+
+    </div>
+
+
+
+    <!-- =========================
+              FOOTER
+    ========================== -->
+
+    <div class="footer">
+
+        <p>
+            Made by his supreme benevolence Pewmoe,
+            first of his name,
+            Sovereign of the 3:00 A.M. coffee run,
+            Lord Commander of the Guessing Strategy,
+            and Archduke of
+            "I'll Study Tomorrow."
+        </p>
+
+        <p>(┛◉Д◉)┛彡┻━┻</p>
+
+    </div>
+
+</div>
+
+
+
+<!--LOAD THE DATA BANKS FIRST -->
+
+<script src="orthoData.js"></script>
+<script src="surgeryData.js"></script>
+<script src="prosData.js"></script>
+<script src="consData.js"></script>
+<script src="Engine.js"></script>
+<script src="os5thData.js"></script>
+<script src="ortho5thData.js"></script>
+<script src="pros5thData.js"></script>
+
+</body>
+
+</html>

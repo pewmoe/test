@@ -1,0 +1,1214 @@
+
+    /*hello, if youre reading this then i apologise in advance for the shit youre about to witness, also here's a poem i wrote for a special someone..
+    A man is fooled ony with a drink 
+A chalice of nectar filled to the brim
+Inebriated with is kin
+dancing while the sirens sing
+Yet in the calming silence
+In the daylight of spring
+I offered you my life as a bird cutting off his wing
+I came to you for a blessing
+Yet left enchanted
+For a man my require a drink
+But with only a glimpse
+I left haunted
+
+A devilish spawn, yet carries purity only god creates
+He made you a mortal, yet made me tremble beneath your gaze
+I had passed by many eyes, yet got lost only in yours
+A torturous pleasure I but only chase
+So i look you in the eye, and get lost in your maze
+Come haunt me and let me wither within your grace
+
+I had come to fear dreams
+for your gaze had twisted them
+A sadistic happiness men would only condemn
+Mortals flee, yet live in fear for you had cursed them
+How can a man feel such freedom, yet surrenders to you as cattle
+Surrounded by walls they built
+Yet named called you the monolith, wanted you to rattle
+To die for love the called it martyrous
+Yet they cursed you and named you callous.*/
+
+/* so yeah im awesome */
+
+/* ======================================================
+                    GLOBAL
+====================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#1e1e1e;
+    color:#d4d4d4;
+
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+
+    line-height:1.6;
+
+    padding:25px;
+
+}
+
+.container{
+
+    width:min(1100px,95%);
+    margin:auto;
+
+}
+
+.hidden{
+
+    display:none !important;
+
+}
+
+
+/* ======================================================
+                    HEADER
+====================================================== */
+
+.header{
+
+    text-align:center;
+
+    margin-bottom:45px;
+
+    padding-bottom:25px;
+
+    border-bottom:2px solid #0e639c;
+
+}
+
+.hero-icon{
+
+    font-size:72px;
+
+    margin-bottom:12px;
+
+    animation:float 4s ease-in-out infinite;
+
+    user-select:none;
+
+}
+
+.header h1{
+
+    font-size:2.5rem;
+
+    color:rgb(255, 255, 255);
+    margin-bottom:12px;
+
+}
+
+.drali{
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    color:#d7d7d7;
+
+}
+
+.hero-subtitle{
+
+    margin-top:14px;
+
+    color:#9d9d9d;
+
+    font-style:italic;
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+
+/* ======================================================
+                INTRO SCREEN
+====================================================== */
+
+#intro-screen{
+
+    animation:fadeUp .45s ease;
+
+}
+
+.intro-header{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+.intro-header h1{
+
+    margin-bottom:10px;
+
+}
+
+.intro-header p{
+
+    margin-top:6px;
+
+}
+
+.choose-subject{
+
+    margin-top:20px;
+
+    color:#9cdcfe;
+
+    font-style:italic;
+
+    font-size:1.1rem;
+
+}
+
+
+/* ======================================================
+                SUBJECT GRID
+====================================================== */
+
+.subject-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+    gap:22px;
+
+    margin-top:35px;
+
+}
+
+.subject-card{
+
+    background:#2d2d2d;
+
+    border:1px solid #404040;
+
+    border-radius:14px;
+
+    padding:28px;
+
+    text-align:center;
+
+    transition:.25s;
+
+    cursor:default;
+
+}
+
+.subject-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:#569cd6;
+
+    box-shadow:0 12px 28px rgba(0,0,0,.35);
+
+}
+
+.subject-emoji{
+
+    font-size:54px;
+
+    margin-bottom:15px;
+
+}
+
+.subject-card h3{
+
+    margin-bottom:12px;
+
+    font-size:1.3rem;
+
+}
+
+.subject-card button{
+
+    margin-top:18px;
+
+    width:100%;
+
+}
+
+
+/* ======================================================
+                    BUTTONS
+====================================================== */
+
+button{
+
+    background:#0e639c;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    padding:12px 18px;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+button:hover{
+
+    background:#1177bb;
+
+    transform:translateY(-2px);
+
+}
+
+button:active{
+
+    transform:scale(.98);
+
+}
+
+.reset-btn{
+
+    background:#505050;
+
+}
+
+.reset-btn:hover{
+
+    background:#6b6b6b;
+
+}
+
+
+/* ======================================================
+                    FOOTER
+====================================================== */
+
+.footer{
+
+    margin-top:70px;
+
+    padding-top:25px;
+
+    border-top:1px solid #404040;
+
+    text-align:center;
+
+    color:#9e9e9e;
+
+}
+
+.footer p{
+
+    margin-top:10px;
+
+}
+
+
+/* ======================================================
+                PAGE ANIMATION
+====================================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}/* ======================================================
+                    QUIZ ENGINE
+====================================================== */
+
+#quiz-screen{
+
+    animation:fadeUp .35s ease;
+
+}
+
+.question-card{
+
+    background:#2d2d2d;
+
+    border:1px solid #404040;
+
+    border-radius:14px;
+
+    padding:24px;
+
+    margin-bottom:24px;
+
+    transition:.25s;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.28);
+
+}
+
+.question-card:hover{
+
+    border-color:#569cd6;
+
+    transform:translateY(-2px);
+
+}
+
+
+/* ======================================================
+                    QUESTIONS
+====================================================== */
+
+.question-text{
+
+    font-weight:700;
+
+    font-size:1.15rem;
+
+    color:#67b7ff;
+
+    margin-bottom:20px;
+
+    line-height:1.6;
+
+}
+
+.options{
+
+    list-style:none;
+
+    padding:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+
+/* Interactive Options type shit */
+
+.option{
+
+    background:#393939;
+
+    border:1px solid transparent;
+
+    border-radius:8px;
+
+    padding:14px;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+.option:hover{
+
+    background:#474747;
+
+    border-color:#569cd6;
+
+    transform:translateX(5px);
+
+}
+
+.option.correct{
+
+    background:#214221 !important;
+
+    border-color:#4caf50;
+
+    color:white;
+
+}
+
+.option.wrong{
+
+    background:#522323 !important;
+
+    border-color:#f44336;
+
+    color:white;
+
+}
+
+.options.disabled .option{
+
+    pointer-events:none;
+
+    cursor:default;
+
+}
+
+
+/* ======================================================
+                    ANSWER BOX
+====================================================== */
+
+.answer-box{
+
+    display:none;
+
+    margin-top:18px;
+
+    padding:15px;
+
+    border-left:5px solid #4caf50;
+
+    background:#243724;
+
+    border-radius:8px;
+
+    color:#9cdcfe;
+
+    animation:fadeUp .3s ease;
+
+}
+
+
+/* ======================================================
+                    CONTROLS
+====================================================== */
+
+.controls{
+
+    position:relative;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:12px;
+
+    margin-bottom:25px;
+
+    padding:16px;
+
+    border-radius:12px;
+
+    background:#252526;
+
+    border:1px solid #404040;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.30);
+
+}
+.button-group{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+}
+
+
+/* ======================================================
+                LECTURE SELECTOR
+====================================================== */
+
+#section-nav{
+
+    min-width:220px;
+
+    background:#363636;
+
+    color:#d4d4d4;
+
+    border:1px solid #4b4b4b;
+
+    border-radius:8px;
+
+    padding:12px;
+
+    transition:.2s;
+
+}
+
+#section-nav:hover{
+
+    border-color:#67b7ff;
+
+}
+
+#section-nav:focus{
+
+    outline:none;
+
+    border-color:#67b7ff;
+
+}
+
+
+/* ======================================================
+                    SCOREBOARD
+====================================================== */
+
+
+.scoreboard {
+  /* Layout & Positioning this fucked me up then i decided to make it a fade in AFTER I finished it :)
+  you can find the js script in engine.js under function triggerScoreboardUpdate :) */
+    /* Fixed Positioning so it hovers over screen everywhere */
+    position: fixed;
+    top: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+ 
+    width: max-content;
+    max-width: 90vw;
+    box-sizing: border-box;
+    padding: 14px 24px;
+ 
+    /* Visual Styling: liquid glass */
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.16), rgba(255, 255, 255, 0.05));
+    -webkit-backdrop-filter: blur(18px) saturate(180%);
+    backdrop-filter: blur(18px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 18px;
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.4),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.08);
+ 
+    /* Hidden by default */
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, border-color 0.25s;
+}
+ 
+.scoreboard:hover {
+    border-color: rgba(103, 183, 255, 0.7);
+}
+ 
+/* Specular highlight: the shiny curve across the top of the glass */
+.scoreboard::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background:
+        radial-gradient(120% 90% at 15% 0%, rgba(255, 255, 255, 0.28), transparent 55%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.10), transparent 40%);
+}
+ 
+.scoreboard > * {
+    position: relative; /* keeps the text above the highlight layer */
+}
+ 
+/* Triggered by JavaScript on score updates */
+.scoreboard.is-visible {
+    pointer-events: auto;
+    animation: showTemporarily 7s forwards;
+}
+ 
+@keyframes showTemporarily {
+    0% {
+        opacity: 0.1;
+        transform: translate(-50%, -12px);
+    }
+    6% {
+        opacity: 0.7;
+        transform: translate(-50%, 0); /* Quick slide down & fade in */
+    }
+    12% {
+        opacity: 0.9;
+        transform: translate(-50%, 0); /* Stays fully visible until ~4.4s */
+    }
+    60% {
+        opacity: 0.9;
+        transform: translate(-50%, 0); /* Stays fully visible until ~4.4s */
+    }
+    80% {
+        opacity: 0.4;
+        transform: translate(-50%, -6px); /* Starts fading out & sliding up */
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -12px); /* Slides up & fades out */
+    }
+}
+ 
+.score-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+ 
+.score-correct {
+    color: #56d956;
+}
+ 
+.score-wrong {
+    color: #ff6464;
+}
+ 
+.score-separator {
+    opacity: .7;
+    color: #cccccc;
+}
+ 
+#streakDisplay {
+    text-align: center;
+    font-weight: bold;
+    color: #f0c96d;
+    font-size: 1rem;
+    margin-top: 4px;
+}
+ 
+#streakMessage {
+    text-align: center;
+    font-size: .85rem;
+    color: #9cdcfe;
+    min-height: 20px;
+    margin-top: 4px;
+    word-wrap: break-word;
+}
+/* ======================================================
+                SECTION SEPARATORS
+====================================================== */
+
+.subject-separator{
+
+    display:flex;
+
+    align-items:center;
+
+    text-align:center;
+
+    margin:60px 0 35px;
+
+    color:#67b7ff;
+
+    font-weight:bold;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+}
+
+.subject-separator::before,
+
+.subject-separator::after{
+
+    content:"";
+
+    flex:1;
+
+    border-bottom:2px solid #569cd6;
+
+}
+
+.subject-separator::before{
+
+    margin-right:15px;
+
+}
+
+.subject-separator::after{
+
+    margin-left:15px;
+
+}
+
+.subject-separator span{
+
+    font-size:1.1rem;
+
+    font-style:italic;
+
+}/* ======================================================
+                    LIGHT MODE
+====================================================== */
+
+body.light-mode{
+
+    background:#f4f4f4;
+
+    color:#333;
+
+}
+
+body.light-mode .header{
+
+    border-bottom-color:#0056b3;
+
+}
+
+body.light-mode .hero-subtitle{
+
+    color:#666;
+
+}
+
+body.light-mode .drali{
+
+    color:#444;
+
+}
+
+
+/* Cards */
+
+body.light-mode .subject-card,
+body.light-mode .question-card,
+body.light-mode .scoreboard,
+body.light-mode .controls{
+
+    background:white;
+
+    border-color:#d9d9d9;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+}
+
+body.light-mode .subject-card:hover,
+body.light-mode .question-card:hover{
+
+    border-color:#0e639c;
+
+}
+
+
+/* Question */
+
+body.light-mode .question-text{
+
+    color:#0056b3;
+
+}
+
+body.light-mode .option{
+
+    background:#eeeeee;
+
+    color:#333;
+
+}
+
+body.light-mode .option:hover{
+
+    background:#dddddd;
+
+}
+
+body.light-mode .option.correct{
+
+    background:#d9f3d9 !important;
+
+    color:#185d18;
+
+}
+
+body.light-mode .option.wrong{
+
+    background:#ffdede !important;
+
+    color:#7c0000;
+
+}
+
+body.light-mode .answer-box{
+
+    background:#eef8ee;
+
+    color:#005b63;
+
+}
+
+
+/* Controls */
+
+body.light-mode #section-nav{
+
+    background:white;
+
+    color:#333;
+
+    border-color:#ccc;
+
+}
+
+body.light-mode button{
+
+    background:#0e639c;
+
+}
+
+body.light-mode .reset-btn{
+
+    background:#707070;
+
+}
+
+
+/* Scoreboard */
+
+body.light-mode #streakDisplay{
+
+    color:#b57614;
+
+}
+
+body.light-mode #streakMessage{
+
+    color:#0056b3;
+
+}
+
+body.light-mode .score-separator{
+
+    color:#444;
+
+}
+
+
+/* Separators */
+
+body.light-mode .subject-separator{
+
+    color:#0056b3;
+
+}
+
+body.light-mode .subject-separator::before,
+body.light-mode .subject-separator::after{
+
+    border-bottom-color:#0056b3;
+
+}
+
+
+/* Footer */
+
+body.light-mode .footer{
+
+    color:#666;
+
+    border-top-color:#cccccc;
+
+}
+
+
+
+/* ======================================================
+                   ANNOYING MOBILE SHIT
+====================================================== */
+
+@media(max-width:900px){
+
+    .controls{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+    .button-group{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    .button-group button{
+
+        flex:1;
+
+        min-width:140px;
+
+    }
+
+    #section-nav{
+
+        width:100%;
+
+    }
+
+}
+
+
+@media(max-width:700px){
+
+    body{
+
+        padding:15px;
+
+    }
+
+    .header h1{
+
+        font-size:2rem;
+
+    }
+
+    .hero-icon{
+
+        font-size:58px;
+
+    }
+
+    .subject-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .subject-card{
+
+        padding:22px;
+
+    }
+
+    .question-card{
+
+        padding:18px;
+
+    }
+
+    .question-text{
+
+        font-size:1rem;
+
+    }
+
+    .scoreboard{
+
+        width:100%;
+
+        display:flex;
+
+    }
+
+    .score-row{
+
+        font-size:1.6rem;
+
+    }
+
+    .subject-separator{
+
+        margin:45px 0 30px;
+
+    }
+
+    .subject-separator span{
+
+        font-size:1rem;
+
+    }
+
+}
+
+
+@media(max-width:420px){
+
+    button{
+
+        width:100%;
+
+    }
+
+}
+
+
+
+/* ======================================================
+                    SMALL POLISH
+====================================================== */
+
+::selection{
+
+    background:#0e639c;
+
+    color:white;
+
+}
+
+button,
+.option,
+.subject-card,
+.question-card{
+
+    will-change:transform;
+
+}
+
+button:focus,
+.option:focus,
+#section-nav:focus{
+
+    outline:2px solid #67b7ff;
+
+    outline-offset:2px;
+
+}
+
+button:disabled{
+
+    opacity:.6;
+
+    cursor:not-allowed;
+
+}
+
+
+/* Smooth scrollbar (Chromium) */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#252526;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#555;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#777;
+
+}
+
+body.light-mode ::-webkit-scrollbar-track{
+
+    background:#ececec;
+
+}
+
+body.light-mode ::-webkit-scrollbar-thumb{
+
+    background:#b0b0b0;
+
+}
+
+
+
+/* ======================================================
+                    FINAL TOUCHES
+====================================================== */
+
+.footer{
+
+    transition:.3s;
+
+}
+
+.footer:hover{
+
+    color:#d4d4d4;
+
+}
+
+.subject-card h3{
+
+    transition:.2s;
+
+}
+
+.subject-card:hover h3{
+
+    color:#67b7ff;
+
+}
+
+.hero-icon{
+
+    filter:drop-shadow(0 0 10px rgba(86,156,214,.35));
+
+}
+
+.scoreboard,
+.controls{
+
+    transition:.25s;
+
+}
+
+.scoreboard:hover,
+.controls:hover{
+
+    border-color:#569cd6;
+
+}
+
+.question-card{
+
+    overflow:visible;
+
+}
+
+.answer-box{
+
+    overflow-wrap:anywhere;
+
+}
